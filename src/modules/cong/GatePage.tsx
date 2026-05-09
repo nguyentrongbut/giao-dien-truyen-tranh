@@ -24,12 +24,6 @@ import {
     CardTitle
 } from '@/components/ui/card'
 
-// ** Icons
-import {
-    CheckCircle2,
-    LockKeyhole
-} from 'lucide-react'
-
 // ** Toast
 import toast from 'react-hot-toast'
 

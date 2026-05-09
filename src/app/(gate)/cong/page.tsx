@@ -1,3 +1,6 @@
+// ** React
+import {Suspense} from "react";
+
 // ** Modules
 import GatePage from '@/modules/cong/GatePage'
 
@@ -23,7 +26,13 @@ export const metadata: Metadata = {
 
 const Gate = () => {
 
-    return <GatePage/>
+    return (
+        <>
+            <Suspense fallback={null}>
+                <GatePage/>
+            </Suspense>
+        </>
+    )
 }
 
 export default Gate
